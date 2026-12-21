@@ -1,6 +1,6 @@
 # AtomOne Peers
 
-Last updated: 2026-12-20 18:00 UTC | Height: 11,805,599 | Verified: 16/45
+Last updated: 2026-12-21 00:00 UTC | Height: 11,809,338 | Verified: 16/45
 
 ## How we collect peers
 
