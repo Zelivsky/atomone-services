@@ -129,9 +129,9 @@ Page: [https://snapshots.apollo-validator.eu/atomone/snapshot.html](https://snap
 
 | Latest Snapshot | |
 |-----------------|---|
-| **Height** | 11,917,478 |
+| **Height** | 11,921,222 |
 | **Size** | 21G (zstd) |
-| **Created** | 2026-12-28T06:12 UTC |
+| **Created** | 2026-12-28T12:13 UTC |
 | | **Update frequency** | Every 6 hours |
 | **Node stop required** | No |
 
